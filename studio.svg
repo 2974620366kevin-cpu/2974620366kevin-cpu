@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<title>Kevin — Creative tools, from pixels to paper</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#101c32"/><stop offset="1" stop-color="#28485c"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe1a8"/><stop offset="1" stop-color="#f89881"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a1e7dc" opacity=".2"/></pattern>
+<clipPath id="frame"><rect width="1200" height="340" rx="24"/></clipPath>
+<path id="star" d="M0 -11Q1 0 10 0Q1 1 0 11Q-1 1 -10 0Q-1 0 0 -11" fill="#ffe6b9"/>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="340" fill="url(#sky)"/>
+<rect width="1200" height="340" fill="url(#dots)"/>
+<circle cx="920" cy="171" r="122" fill="url(#sun)"/>
+<circle cx="920" cy="171" r="141" fill="none" stroke="#ffddb4" opacity=".35"/>
+<path d="M525 340L706 211 745 221 831 155 900 206 965 168 1020 198 1140 108 1200 139V340" fill="#527984"/>
+<path d="M555 340Q723 233 799 236T990 227L1107 171 1200 193V340" fill="#305564"/>
+<path d="M490 340Q654 295 783 292L948 268 1200 210V340" fill="#122237"/>
+<g fill="none" stroke="#91d8ce" stroke-width="1.6" opacity=".72">
+<path d="M416 360 C665 306 620 184 794 238 S1070 376 1230 135"/><path d="M416 367 C665 315 620 191 794 245 S1070 382 1230 143"/><path d="M416 374 C665 324 620 198 794 252 S1070 388 1230 151"/><path d="M416 381 C665 333 620 205 794 259 S1070 394 1230 159"/><path d="M416 388 C665 342 620 212 794 266 S1070 400 1230 167"/><path d="M416 395 C665 351 620 219 794 273 S1070 406 1230 175"/><path d="M416 402 C665 360 620 226 794 280 S1070 412 1230 183"/><path d="M416 409 C665 369 620 233 794 287 S1070 418 1230 191"/><path d="M416 416 C665 378 620 240 794 294 S1070 424 1230 199"/><path d="M416 423 C665 387 620 247 794 301 S1070 430 1230 207"/><path d="M416 430 C665 396 620 254 794 308 S1070 436 1230 215"/>
+</g>
+<path d="M830 296 Q846 286 868 283 Q855 242 898 212 Q874 196 890 140 L914 159 Q929 155 944 160 L968 140 Q979 191 952 211 Q979 254 964 288 Q1010 306 1029 260 Q1040 239 1051 254 Q1061 269 1034 293 Q1000 324 934 304 L830 312Z" fill="#0d192a"/>
+<path d="M815 306Q899 285 972 305T1200 280V340H705Z" fill="#0d192a"/>
+<path d="M890 140L914 159Q929 155 944 160L968 140" stroke="#ffefcd" stroke-width="2" fill="none"/>
+<use href="#star" x="727" y="104"/><use href="#star" x="1090" y="66"/><use href="#star" x="627" y="186"/>
+<g font-family="Verdana,Arial,sans-serif">
+<text x="70" y="80" fill="#92e0d2" font-size="18" letter-spacing="5">CREATIVE TOOLS</text>
+<text x="62" y="203" fill="#fff6e8" font-weight="bold" font-size="122" letter-spacing="-6">Kevin<tspan fill="#ffa78b">.</tspan></text>
+<text x="70" y="268" fill="#e3e9ed" font-size="30" letter-spacing="1">From pixels to paper</text>
+</g></g></svg>
